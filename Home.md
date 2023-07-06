@@ -1,18 +1,18 @@
-Welcome to the CardiacRecorder!
+## Welcome to the CardiacRecorder!
 
 ***
-Contributors:
+# Contributors:
 | Contributor1 | Contributors 2 |
 | -------- | -------- | 
 | Hasibul Islam   | Akik Ashraf Rafi   | 
 | 1907006   | 1907009   | 
 |GitHub: [Hasibul](https://github.com/Hasibul006)  | GitHub: [Rafi](https://github.com/Rafi260) |
 
-Introduction:
+# Introduction:
 
 This android application is used to store the heart condition. The systolic and diastolic pressure and the heartbeat per minute is stored in this app. User can edit or delete these data according to their needs. The Heart Pressure Data Recording project aims to develop a device for recording and monitoring blood pressure measurements. This wiki serves as a comprehensive resource for understanding and contributing to the project.
 
-Important links:
+# Important links:
 
 * [UML diagram](https://github.com/Hasibul006/CardiacRecorder_6_9/blob/main/UML.jpg)
 * [Project simulation video](https://github.com/Hasibul006/CardiacRecorder_6_9/blob/main/projectVideo.mp4)
