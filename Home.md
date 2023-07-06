@@ -19,3 +19,4 @@ This android application is used to store the heart condition. The systolic and 
 * [UI mockup](https://github.com/Hasibul006/CardiacRecorder_6_9/blob/main/UI%20mockpu.jpg)
 * [UI test](https://github.com/Hasibul006/CardiacRecorder_6_9/blob/main/UItest.mp4)
 * [Unit test](https://github.com/Hasibul006/CardiacRecorder_6_9/blob/main/Unit.mp4)
+* [UIaddTest](https://github.com/Hasibul006/CardiacRecorder_6_9/blob/main/UIaddTest.mp4)
